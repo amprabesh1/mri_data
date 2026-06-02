@@ -1,0 +1,20 @@
+# Confidential MRI Data
+mri/
+
+# Model weights (large files)
+*.keras
+*.h5
+
+# Virtual environment
+tf_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE and system files
+.idea/
+.DS_Store
